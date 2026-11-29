@@ -1,8 +1,8 @@
-\# Backend
+# Backend
 
 
 
-\## Übersicht
+## Übersicht
 
 
 
@@ -16,49 +16,49 @@ Sprachassistenzsystems Smart Study.
 
 
 
-\## Technologien
+## Technologien
 
 
 
-\- Python
+- Python
 
-\- FastAPI
+- FastAPI
 
-\- Uvicorn
+- Uvicorn
 
-\- MySQL
+- MySQL
 
-\- bcrypt
+- bcrypt
 
-\- Pydantic
+- Pydantic
 
-\- pytest
-
-
-
-\## Funktionsumfang
+- pytest
 
 
 
-\- Benutzeranmeldung mit bcrypt-Passwortvalidierung
+## Funktionsumfang
 
-\- Erstellung und Verwaltung von Chats
 
-\- Abruf und Speicherung der Chat-Historie
 
-\- Weiterleitung von Audiodaten und Gesprächskontext
+- Benutzeranmeldung mit bcrypt-Passwortvalidierung
+
+- Erstellung und Verwaltung von Chats
+
+ Abruf und Speicherung der Chat-Historie
+
+ Weiterleitung von Audiodaten und Gesprächskontext
 
 &nbsp; an den GPU-Server
 
-\- Rückgabe KI-generierter Audioantworten
+- Rückgabe KI-generierter Audioantworten
 
-\- Strukturierte Fehlerbehandlung und Logging
+- Strukturierte Fehlerbehandlung und Logging
 
-\- HTTPS-Kommunikation mittels TLS
+- HTTPS-Kommunikation mittels TLS
 
 
 
-\## REST-API
+## REST-API
 
 
 
@@ -78,7 +78,7 @@ Sprachassistenzsystems Smart Study.
 
 
 
-\## Projektstruktur
+## Projektstruktur
 
 
 
@@ -106,7 +106,7 @@ backend/
 
 
 
-\## Installation und Konfiguration
+## Installation und Konfiguration
 
 
 
@@ -152,7 +152,7 @@ python main.py
 
 
 
-\## Tests
+## Tests
 
 
 
@@ -184,7 +184,7 @@ python -m pytest
 
 
 
-\## Gesamtprojekt
+## Gesamtprojekt
 
 
 
