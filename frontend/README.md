@@ -1,73 +1,93 @@
-# React + TypeScript + Vite
+# Smart Study – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Übersicht
 
-Currently, two official plugins are available:
+Das Frontend stellt die webbasierte Benutzeroberfläche
+des KI-gestützten Sprachassistenzsystems Smart Study dar,
+welches im Rahmen meiner Bachelorarbeit entwickelt wurde.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologien
 
-## React Compiler
+- React
+- TypeScript
+- Vite
+- tailwindcss
+- ESLint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funktionsumfang
 
-## Expanding the ESLint configuration
+- Benutzeranmeldung
+- Aufnahme von Spracheingaben
+- Übertragung von Audiodaten an das Backend
+- Wiedergabe KI-generierter Audioantworten
+- Erstellung und Verwaltung von Chats
+- Darstellung des Chatverlaufs
+- Fehlerbehandlung und Benutzerbenachrichtigungen
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Projektstruktur
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+frontend/
+├── public/
+├── src/
+│   ├── components/
+│   ├── hooks/
+│   ├── pages/
+│   ├── services/
+│   ├── test/
+│   ├── types/
+│   ├── App.tsx
+│   └── main.tsx
+├── package.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Architektur
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Das Frontend kommuniziert über eine REST-API mit dem
+Python-basierten FastAPI-Backend.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Die Benutzeroberfläche, Kommunikationslogik und
+Audioverarbeitung im Browser sind in separate
+Komponenten, Services und Hooks unterteilt.
+
+## Installation
+
+Voraussetzungen:
+
+- Node.js
+- npm
+- Konfiguriertes Backend
+
+Abhängigkeiten installieren:
+
+```bash
+npm ci
 ```
+
+Entwicklungsserver starten:
+
+```bash
+npm run dev
+```
+
+Produktions-Build erstellen:
+
+```bash
+npm run build
+```
+
+## Tests
+
+Für ausgewählte Komponenten der Benutzeroberfläche
+wurden automatisierte Tests implementiert.
+
+## Konfiguration
+
+Für den vollständigen Betrieb ist ein erreichbares
+und entsprechend konfiguriertes Backend erforderlich.
+
+## Gesamtprojekt
+
+Weitere Informationen zur Systemarchitektur befinden
+sich in der [übergeordneten Projektdokumentation](../README.md).
