@@ -60,22 +60,15 @@ Mein eigener Entwicklungsbeitrag umfasst:
 
 - Anpassung der bestehenden Docker-Compose-Konfiguration
 - Vollständige Konzeption und Erstellung des System-Prompts
-  
 &nbsp; für einen didaktischen KI-Lernassistenten mit Schwerpunkt
 &nbsp; Lineare Algebra
-
 - Erstellung der HALLUCINATION\_PHRASES zur heuristischen
-  
 &nbsp; Erkennung typischer fehlerhafter Whisper-Transkriptionen
-
 - Anpassung der REST-Schnittstelle an das eigene Backend
 - Weiterentwicklung des Endpunkts `/process-audio`
 - Einführung einer strukturierten Fehlerbehandlung
-
 &nbsp; mit Fehlercodes, Verarbeitungsphasen und
-
 &nbsp; benutzerorientierten Fehlermeldungen
-
 
 
 Das Dockerfile und die requirements.txt wurden aus
