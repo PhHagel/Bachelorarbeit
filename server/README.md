@@ -197,6 +197,5 @@ ausreichende Hardwareressourcen benötigt.
 
 
 Weitere Informationen zur Systemarchitektur befinden
-
-sich in der \[übergeordneten Projektdokumentation](../README.md).
+sich in der [übergeordneten Projektdokumentation](../README.md).
 
