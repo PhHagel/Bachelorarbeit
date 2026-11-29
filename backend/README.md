@@ -4,34 +4,21 @@
 
 ## Übersicht
 
-
-
 Das Backend bildet die zentrale Schnittstelle zwischen
-
 dem React-Frontend, der MySQL-Datenbank und dem
-
 GPU-basierten Audioverarbeitungsserver des
-
 Sprachassistenzsystems Smart Study.
 
 
 
 ## Technologien
 
-
-
 - Python
-
 - FastAPI
-
 - Uvicorn
-
 - MySQL
-
 - bcrypt
-
 - Pydantic
-
 - pytest
 
 
@@ -67,110 +54,65 @@ Sprachassistenzsystems Smart Study.
 
 
 ```text
-
 backend/
-
 ├── tests/
-
 │   └── test\_api.py
-
 ├── .env.example
-
 ├── .gitignore
-
 ├── main.py
-
 ├── passwordHash\_Generator.py
-
 ├── requirements.txt
-
 └── README.md
-
 ```
 
 
 
 ## Installation und Konfiguration
 
-
-
 Python-Abhängigkeiten installieren:
 
-
-
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
 Die Konfiguration erfolgt über Umgebungsvariablen.
-
 Eine Beispielkonfiguration befindet sich in der
-
 Datei `.env.example`.
 
 
-
 Für den vollständigen Betrieb werden eine konfigurierte
-
 MySQL-Datenbank, ein erreichbarer GPU-Server sowie
-
 entsprechende TLS-Zertifikatsdateien benötigt.
 
 
-
 Nach Einrichtung der Konfiguration kann das Backend
-
 gestartet werden:
 
 
 
 ```bash
-
 python main.py
-
 ```
 
 
 
 ## Tests
 
-
-
 Für ausgewählte API-Endpunkte wurden neun automatisierte
-
 Tests mit pytest und dem FastAPI TestClient implementiert.
 
-
-
 Dabei werden sowohl erfolgreiche Anfragen als auch
-
 verschiedene Fehlerfälle überprüft. Datenbankverbindungen
-
 und externe Serveranfragen werden durch Mocks simuliert.
 
-
-
 Die Tests können nach Einrichtung der Umgebungsvariablen
-
 aus dem Backend-Verzeichnis ausgeführt werden:
 
-
-
 ```bash
-
 python -m pytest
-
 ```
 
-
-
 ## Gesamtprojekt
-
-
 
 Weitere Informationen zur Systemarchitektur befinden
 sich in der [übergeordneten Projektdokumentation](../README.md).
