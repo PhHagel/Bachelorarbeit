@@ -63,17 +63,11 @@ Sprachassistenzsystems Smart Study.
 
 
 | Methode | Endpunkt | Beschreibung |
-
 |---|---|---|
-
 | POST | `/api/login` | Benutzeranmeldung |
-
 | POST | `/api/newChat` | Erstellung eines neuen Chats |
-
 | GET | `/api/chats/{usr\_id}` | Abruf vorhandener Chats |
-
 | GET | `/api/chat-history/{cht\_id}` | Abruf des Chatverlaufs |
-
 | POST | `/api/audioToServer` | Weiterleitung der Audioanfrage |
 
 
