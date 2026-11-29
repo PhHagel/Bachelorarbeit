@@ -38,22 +38,12 @@ Sprachassistenzsystems Smart Study.
 
 ## Funktionsumfang
 
-
-
 - Benutzeranmeldung mit bcrypt-Passwortvalidierung
-
 - Erstellung und Verwaltung von Chats
-
- Abruf und Speicherung der Chat-Historie
-
- Weiterleitung von Audiodaten und Gesprächskontext
-
-&nbsp; an den GPU-Server
-
+- Abruf und Speicherung der Chat-Historie
+- Weiterleitung von Audiodaten und Gesprächskontext an den GPU-Server
 - Rückgabe KI-generierter Audioantworten
-
 - Strukturierte Fehlerbehandlung und Logging
-
 - HTTPS-Kommunikation mittels TLS
 
 
