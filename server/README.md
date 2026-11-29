@@ -7,11 +7,9 @@
 Die Serverumgebung übernimmt die KI-basierte
 Sprachverarbeitung des Sprachassistenzsystems.
 
-
 Ein zentraler FastAPI-Orchestrator koordiniert die
 Kommunikation zwischen Spracherkennung, Sprachmodell
 und Sprachsynthese.
-
 
 Die einzelnen Dienste werden mithilfe von Docker Compose
 in separaten Containern betrieben.
