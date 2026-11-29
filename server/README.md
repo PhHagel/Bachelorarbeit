@@ -34,15 +34,15 @@ in separaten Containern betrieben.
 ## Verarbeitungsablauf
 
 1. Empfang der Audiodatei und des Gesprächskontexts
-&nbsp;  vom Backend
+&nbsp; vom Backend
 2. Transkription der Spracheingabe mittels Whisper
 3. Prüfung auf leere Transkripte und mögliche
-&nbsp;  STT-Halluzinationen
+&nbsp; STT-Halluzinationen
 4. Generierung einer kontextbezogenen Antwort
-&nbsp;  durch das Sprachmodell
+&nbsp; durch das Sprachmodell
 5. Umwandlung der Antwort in Sprache mittels Piper
 6. Rückgabe des Transkripts, der Modellantwort und
-&nbsp;  der Base64-kodierten WAV-Datei an das Backend
+&nbsp; der Base64-kodierten WAV-Datei an das Backend
 
 
 
