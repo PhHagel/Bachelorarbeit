@@ -80,7 +80,14 @@ npm run build
 ## Tests
 
 Für ausgewählte Komponenten der Benutzeroberfläche
-wurden automatisierte Tests implementiert.
+wurden zehn automatisierte Tests mit Vitest und
+React Testing Library implementiert.
+
+Die Tests können folgendermaßen ausgeführt werden:
+
+```bash
+npm run test:run
+```
 
 ## Konfiguration
 
