@@ -33,16 +33,12 @@ in separaten Containern betrieben.
 
 ## Verarbeitungsablauf
 
-1. Empfang der Audiodatei und des Gesprächskontexts
-&nbsp; vom Backend
+1. Empfang der Audiodatei und des Gesprächskontexts vom Backend
 2. Transkription der Spracheingabe mittels Whisper
-3. Prüfung auf leere Transkripte und mögliche
-&nbsp; STT-Halluzinationen
-4. Generierung einer kontextbezogenen Antwort
-&nbsp; durch das Sprachmodell
+3. Prüfung auf leere Transkripte und mögliche STT-Halluzinationen
+4. Generierung einer kontextbezogenen Antwort durch das Sprachmodell
 5. Umwandlung der Antwort in Sprache mittels Piper
-6. Rückgabe des Transkripts, der Modellantwort und
-&nbsp; der Base64-kodierten WAV-Datei an das Backend
+6. Rückgabe des Transkripts, der Modellantwort und der Base64-kodierten WAV-Datei an das Backend
 
 
 
@@ -59,16 +55,11 @@ die Anforderungen angepasst wurde.
 Mein eigener Entwicklungsbeitrag umfasst:
 
 - Anpassung der bestehenden Docker-Compose-Konfiguration
-- Vollständige Konzeption und Erstellung des System-Prompts
-&nbsp; für einen didaktischen KI-Lernassistenten mit Schwerpunkt
-&nbsp; Lineare Algebra
-- Erstellung der HALLUCINATION\_PHRASES zur heuristischen
-&nbsp; Erkennung typischer fehlerhafter Whisper-Transkriptionen
+- Vollständige Konzeption und Erstellung des System-Prompts für einen didaktischen KI-Lernassistenten mit Schwerpunkt Lineare Algebra
+- Erstellung der HALLUCINATION\_PHRASES zur heuristischen Erkennung typischer fehlerhafter Whisper-Transkriptionen
 - Anpassung der REST-Schnittstelle an das eigene Backend
 - Weiterentwicklung des Endpunkts `/process-audio`
-- Einführung einer strukturierten Fehlerbehandlung
-&nbsp; mit Fehlercodes, Verarbeitungsphasen und
-&nbsp; benutzerorientierten Fehlermeldungen
+- Einführung einer strukturierten Fehlerbehandlung mit Fehlercodes, Verarbeitungsphasen und benutzerorientierten Fehlermeldungen
 
 
 Das Dockerfile und die requirements.txt wurden aus
