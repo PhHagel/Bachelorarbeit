@@ -1,0 +1,77 @@
+services:
+  # Orchestrator (FastAPI) – einziger Port nach außen (für VPN / Philipp)
+  orchestrator:
+    build: ./orchestrator
+    container_name: orchestrator
+    restart: unless-stopped
+    ports:
+      - "8500:8500"
+    environment:
+      - PORT=8500
+
+      # interne Service-URLs
+      - OLLAMA_URL=http://ollama:8501
+      - LLM_MODEL=gpt-oss:20b
+
+      # Whisper ASR Webservice (fertiges Image) – intern fix auf 9000
+      - WHISPER_URL=http://whisper:9000/asr
+
+      # Piper OpenAI TTS (fertiges Image) – wir setzen intern 8503
+      - PIPER_URL=http://piper:8503/v1/audio/speech
+
+      # Defaults
+      - DEFAULT_LANG=de
+      - DEFAULT_PIPER_VOICE=de_DE-thorsten-high
+
+      - REQUEST_TIMEOUT_S=180
+      - MAX_AUDIO_MB=25
+
+    depends_on:
+      - ollama
+      - whisper
+      - piper
+
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8500"]
+
+  # Ollama (LLM) – intern auf 8501
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    restart: unless-stopped
+    environment:
+      - OLLAMA_HOST=0.0.0.0:8501
+    expose:
+      - "8501"
+    volumes:
+      - ollama_models:/root/.ollama
+
+  # Whisper ASR Webservice (fertiges Image, intern 9000)
+  whisper:
+    image: onerahmet/openai-whisper-asr-webservice:latest
+    container_name: whisper
+    restart: unless-stopped
+    environment:
+      - ASR_ENGINE=faster_whisper
+      - ASR_MODEL=medium
+    expose:
+      - "9000"
+    volumes:
+      - whisper_cache:/root/.cache
+
+  # Piper OpenAI TTS Server (fertiges Image, intern 8503)
+  piper:
+    image: kamilkrawiec/piper-openai-tts:latest
+    container_name: piper
+    restart: unless-stopped
+    environment:
+      - PORT=8503
+      - DATA_DIR=/data
+    expose:
+      - "8503"
+    volumes:
+      - piper_data:/data
+
+volumes:
+  ollama_models:
+  whisper_cache:
+  piper_data:
