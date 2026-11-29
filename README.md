@@ -1,8 +1,8 @@
-\# Bachelorarbeit
+# Bachelorarbeit
 
 
 
-\## Projektübersicht
+## Projektübersicht
 
 
 
@@ -10,7 +10,7 @@ Dieses Repository enthält die Softwarekomponenten meiner Bachelorarbeit.
 
 
 
-\## Repository-Struktur
+## Repository-Struktur
 
 
 
@@ -26,7 +26,7 @@ Dieses Repository enthält die Softwarekomponenten meiner Bachelorarbeit.
 
 
 
-\## Systemarchitektur
+## Systemarchitektur
 
 
 
