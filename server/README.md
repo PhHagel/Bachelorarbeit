@@ -31,21 +31,13 @@ in separaten Containern betrieben.
 
 
 | Technologie | Verwendung |
-
 |---|---|
-
 | Python | Serverseitige Verarbeitungslogik |
-
 | FastAPI | REST-Schnittstelle des Orchestrators |
-
 | HTTPX | Asynchrone Service-Kommunikation |
-
 | Docker / Docker Compose | Containerisierung |
-
 | Whisper (faster-whisper, medium) | Speech-to-Text |
-
 | Ollama (gpt-oss:20b) | Large Language Model |
-
 | Piper | Text-to-Speech |
 
 
