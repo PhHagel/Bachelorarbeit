@@ -41,7 +41,7 @@ Erklärungen und weiterführende Fragen.
 
 | Bereich | Technologien |
 |---|---|
-| Frontend | React, TypeScript, Vite, CSS |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
 | Backend | Python, FastAPI, Uvicorn |
 | Datenbank | MySQL |
 | Passwortvalidierung | bcrypt |
