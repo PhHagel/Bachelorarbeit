@@ -1,8 +1,8 @@
-\# Server
+# Server
 
 
 
-\## Übersicht
+## Übersicht
 
 
 
@@ -26,7 +26,7 @@ in separaten Containern betrieben.
 
 
 
-\## Technologien
+## Technologien
 
 
 
@@ -50,7 +50,7 @@ in separaten Containern betrieben.
 
 
 
-\## Verarbeitungsablauf
+## Verarbeitungsablauf
 
 
 
@@ -76,7 +76,7 @@ in separaten Containern betrieben.
 
 
 
-\## Eigener Entwicklungsbeitrag
+## Eigener Entwicklungsbeitrag
 
 
 
@@ -94,23 +94,23 @@ Mein eigener Entwicklungsbeitrag umfasst:
 
 
 
-\- Anpassung der bestehenden Docker-Compose-Konfiguration
+- Anpassung der bestehenden Docker-Compose-Konfiguration
 
-\- Vollständige Konzeption und Erstellung des System-Prompts
+- Vollständige Konzeption und Erstellung des System-Prompts
 
 &nbsp; für einen didaktischen KI-Lernassistenten mit Schwerpunkt
 
 &nbsp; Lineare Algebra
 
-\- Erstellung der HALLUCINATION\_PHRASES zur heuristischen
+- Erstellung der HALLUCINATION\_PHRASES zur heuristischen
 
 &nbsp; Erkennung typischer fehlerhafter Whisper-Transkriptionen
 
-\- Anpassung der REST-Schnittstelle an das eigene Backend
+- Anpassung der REST-Schnittstelle an das eigene Backend
 
-\- Weiterentwicklung des Endpunkts `/process-audio`
+- Weiterentwicklung des Endpunkts `/process-audio`
 
-\- Einführung einer strukturierten Fehlerbehandlung
+- Einführung einer strukturierten Fehlerbehandlung
 
 &nbsp; mit Fehlercodes, Verarbeitungsphasen und
 
@@ -124,7 +124,7 @@ der bestehenden Serverimplementierung übernommen.
 
 
 
-\## Prompt Engineering
+## Prompt Engineering
 
 
 
@@ -146,19 +146,19 @@ Ein besonderer Fokus liegt auf:
 
 
 
-\- Didaktischer Gesprächsführung
+- Didaktischer Gesprächsführung
 
-\- Gezielten Hilfestellungen und Leitfragen
+- Gezielten Hilfestellungen und Leitfragen
 
-\- Eigenständiger Fehlererkennung durch Studierende
+- Eigenständiger Fehlererkennung durch Studierende
 
-\- Sprachoptimierter Ausgabe ohne Markdown und LaTeX
+- Sprachoptimierter Ausgabe ohne Markdown und LaTeX
 
-\- Einschränkung unerwünschter Modellantworten
+- Einschränkung unerwünschter Modellantworten
 
 
 
-\## Projektstruktur
+## Projektstruktur
 
 
 
@@ -182,7 +182,7 @@ server/
 
 
 
-\## Betriebsumgebung
+## Betriebsumgebung
 
 
 
@@ -200,7 +200,7 @@ ausreichende Hardwareressourcen benötigt.
 
 
 
-\## Gesamtprojekt
+## Gesamtprojekt
 
 
 
