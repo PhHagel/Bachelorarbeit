@@ -1,4 +1,4 @@
-# Frontend
+# Smart Study - Frontend
 
 ## Übersicht
 
